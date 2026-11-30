@@ -1,0 +1,70 @@
+{
+  "exercises": [
+    {
+      "name": "Ejercicio 1 Profe (μ=170, σ=30)",
+      "distribution": "normal",
+      "mu": 170,
+      "sigma": 30,
+      "referenceMin": 130,
+      "referenceMax": 240,
+      "intervals": [
+        { "a": 170, "b": 200 },
+        { "a": 170, "b": 220 },
+        { "a": 170, "b": 240 }
+      ]
+    },
+    {
+      "name": "Ejercicio 2 Profe (μ=150, σ=20)",
+      "distribution": "normal",
+      "mu": 150,
+      "sigma": 20,
+      "referenceMin": 120,
+      "referenceMax": 170,
+      "intervals": [
+        { "a": 120, "b": 150 },
+        { "a": 130, "b": 150 },
+        { "a": 140, "b": 150 },
+        { "a": 145, "b": 150 }
+      ]
+    },
+    {
+      "name": "Chi-Cuadrada U4 (ν=14, x=21.7)",
+      "distribution": "chiSquare",
+      "degrees": 14,
+      "x": 21.7,
+      "sampleSize": 15,
+      "sampleVariance": 6.2,
+      "referenceVariance": 4
+    },
+    {
+      "name": "F de Fisher U4 (ν₁=9, ν₂=12, x=2.50)",
+      "distribution": "fisher",
+      "degreesOne": 9,
+      "degreesTwo": 12,
+      "x": 2.5,
+      "varianceOne": 18.5,
+      "varianceTwo": 7.4
+    },
+    {
+      "name": "Binomial (n=12, p=0.35, k=4)",
+      "distribution": "binomial",
+      "n": 12,
+      "p": 0.35,
+      "k": 4
+    },
+    {
+      "name": "Hipergeométrica (N=50, K=15, n=10, k=3)",
+      "distribution": "hypergeometric",
+      "population": 50,
+      "successes": 15,
+      "sample": 10,
+      "k": 3
+    },
+    {
+      "name": "Poisson (λ=4.5, k=6)",
+      "distribution": "poisson",
+      "lambda": 4.5,
+      "k": 6
+    }
+  ]
+}

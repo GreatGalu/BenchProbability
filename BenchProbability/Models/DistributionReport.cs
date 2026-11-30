@@ -12,6 +12,9 @@ public sealed class DistributionReport
     /// <summary>Fórmula teórica en texto matemático Unicode.</summary>
     public string TheoreticalFormula { get; init; } = string.Empty;
 
+    /// <summary>Despeje de datos faltantes (vacío cuando no hubo nada que despejar).</summary>
+    public List<string> Derivation { get; } = new();
+
     /// <summary>Sustitución explícita con los valores ingresados por el usuario.</summary>
     public string Substitution { get; init; } = string.Empty;
 
